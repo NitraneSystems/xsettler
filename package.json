@@ -1,0 +1,14 @@
+{
+  "name": "x500-settler",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "build": "pnpm -r --filter @x500/classifier --filter @x500/db --filter @x500/protocol-hedera-v1-client --filter @x500/wrap --filter @x500/shared --filter @x500/settler run build",
+    "dev": "pnpm --filter @x500/settler dev",
+    "start": "pnpm --filter @x500/settler start",
+    "typecheck": "pnpm -r run typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

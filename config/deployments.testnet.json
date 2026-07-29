@@ -1,0 +1,17 @@
+{
+  "network": "hedera:testnet",
+  "deployedAt": "2026-07-15T15:17:12.040Z",
+  "authorityEvm": "0x4734fc2b5b109c85fcba275c2f5345111d005793",
+  "registry": {
+    "contractId": "0.0.9585429",
+    "evmAddress": "0x0000000000000000000000000000000000924315"
+  },
+  "pool": {
+    "contractId": "0.0.9585433",
+    "evmAddress": "0x0000000000000000000000000000000000924319"
+  },
+  "settler": {
+    "contractId": "0.0.9585437",
+    "evmAddress": "0x000000000000000000000000000000000092431d"
+  }
+}

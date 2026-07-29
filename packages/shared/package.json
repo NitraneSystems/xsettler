@@ -1,0 +1,29 @@
+{
+  "name": "@x500/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "x500 Hedera-only chain adapter leaf. No Solana/EVM.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hiero-ledger/sdk": "2.85.0",
+    "@x402/hedera": "^2.18.0",
+    "@x500/protocol-hedera-v1-client": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.0"
+  }
+}
